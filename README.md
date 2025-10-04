@@ -1,16 +1,51 @@
-# React + Vite
+# <👨🏻‍💻> AI Based Component-Generator </👨🏻‍💻>
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+#### ⭐Project Summary
+**ComponentAI** is an innovative tool designed to help developers quickly generate reusable UI components with ease. This app uses gemini api to generate high-quality, customizable code for various UI components, enabling developers to preview and download the generated code instantly.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🌟 Live Preview
 
-## React Compiler
+Check out the live version of my app:
+[🔗 View Project](https://component-ai-k1ky.onrender.com)
 
-The React Compiler is not enabled on this template. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+### Technologies Used:
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- ⚛️React: A JavaScript library for building user interfaces, enabling dynamic, component-based development.
+- 🎨Tailwind CSS: A utility-first CSS framework for building custom designs directly in your markup, making styling faster and more flexible.
+- ✦︎Gemini API: The AI engine behind the component generation, providing intelligent, data-driven design and code generation.
+- 🔥JavaScript: The programming language that drives the logic behind the component generator and interaction within the app.
+
+---
+
+### Key Features:
+
+- 🚀AI-Powered Code Generation: Leverage the power of AI to automatically generate well-structured, reusable UI components.
+- ⭐Instant Preview: See a live preview of your generated components before downloading them.
+- ✨Code Download: Once you're satisfied with your component, you can easily download the source code in your device.
+- 🌟Customizable Options: Modify the design, layout, and functionality of the component to match your requirements.
+- ⏳Fast Workflow: Streamline the development process with quick component generation and easy integration into your projects.
+
+---
+
+### Build the app for production
+
+```shell
+npm run build
+```
+
+### Run the app locally for development
+
+```shell
+npm run dev
+```
+---
+
+## 🔥 Contributing
+
+## Feel free to fork this repository, open issues, or submit pull requests.
+
+💙 Made with passion by **Abhishek Jain**
